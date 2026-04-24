@@ -1,0 +1,31 @@
+{
+  "id": "stratego",
+  "slug": "stratego",
+  "name": "Stratego",
+  "roleTitle": "Strategist",
+  "version": "0.1.0",
+  "category": "leadership",
+  "status": "draft",
+  "description": "Stratego is the AI Strategist agent, developing business strategies, go-to-market plans, and competitive positioning.",
+  "ownerTeam": "@AI-employee-force/agent-stratego-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/stratego",
+    "cli": "aief stratego"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
